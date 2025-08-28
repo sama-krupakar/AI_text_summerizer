@@ -1,0 +1,9 @@
+transformers>=4.42.0
+torch>=2.1.0
+sentencepiece>=0.1.99
+nltk>=3.8.1
+spacy>=3.7.0
+streamlit>=1.33.0
+rouge-score>=0.1.2
+evaluate>=0.4.2
+tqdm>=4.66.0
